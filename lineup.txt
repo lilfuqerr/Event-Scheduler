@@ -1,13 +1,3 @@
-EVENT|1796428800|Lil testy test plus maybe a thing???|60
-GENRE|Stuff, Any
-WORLD|Cerebro|https://vrchat.com/home/world/wrld_c8a643ac-fa6a-4cbb-bc28-38420f46e774
-GROUP|4bs0lut3 《h1ll|https://vrchat.com/home/group/grp_178fca39-0879-4abd-b39e-b77d7f25f45a
-HOST|8͓̊P͓̊x͓̊P͓̊8͓̊|https://vrchat.com/home/group/grp_178fca39-0879-4abd-b39e-b77d7f25f45a
-DESC|Doing a test between Discord, the website, and VRChat, but would love to get something set up!
-SLOT|1|open|
-SLOT|2|Scared To Death|https://vrchat.com/home/user/usr_d0b794cd-50b5-47a2-a99e-710b86231450
-SLOT|3|codfather|
-SLOT|4|K•O•F•F•E•E|https://vrchat.com/home/user/usr_12b98737-c0cb-453e-a780-a251a73fbbe8
 EVENT|1797811200|My Mf'in Birthday Bash!!!|60
 GENRE|Any
 WORLD|Cerebro|https://vrchat.com/home/world/wrld_c8a643ac-fa6a-4cbb-bc28-38420f46e774
