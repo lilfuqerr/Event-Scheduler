@@ -8,5 +8,5 @@ SLOT|1|nøjī|https://vrchat.com/home/user/usr_10effb17-5ed8-41e9-b724-0989e9e95
 SLOT|2|Ranma Joka|https://vrchat.com/home/user/usr_11b1b885-4c13-4ce0-9056-031dc4444a65
 SLOT|3|K•O•F•F•E•E|https://vrchat.com/home/user/usr_12b98737-c0cb-453e-a780-a251a73fbbe8
 SLOT|4|˚ʚᴋɪᴛᴛʏɞ˚|https://vrchat.com/home/user/usr_7201170c-b06b-477f-abb3-87616d552d4b
-SLOT|5|open|
+SLOT|5|Ranma Joka|https://vrchat.com/home/user/usr_11b1b885-4c13-4ce0-9056-031dc4444a65
 SLOT|6|Yosh࿇|https://vrchat.com/home/user/usr_0ea52546-0c35-4715-9921-164301a13013
