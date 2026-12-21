@@ -1,12 +1,1 @@
-EVENT|1797811200|My Mf'in Birthday Bash!!!|60
-GENRE|Any
-WORLD|Cerebro|https://vrchat.com/home/world/wrld_c8a643ac-fa6a-4cbb-bc28-38420f46e774
-GROUP|4bs0lut3 《h1ll|https://vrchat.com/home/group/grp_178fca39-0879-4abd-b39e-b77d7f25f45a
-HOST|8͓̊P͓̊x͓̊P͓̊8͓̊|https://vrchat.com/home/group/grp_178fca39-0879-4abd-b39e-b77d7f25f45a
-DESC|Its gonna be my birthday!!!! Pull thrrroooouuuuugggggghhhhhh!!!!!
-SLOT|1|nøjī|https://vrchat.com/home/user/usr_10effb17-5ed8-41e9-b724-0989e9e95420
-SLOT|2|Ranma Joka|https://vrchat.com/home/user/usr_11b1b885-4c13-4ce0-9056-031dc4444a65
-SLOT|3|K•O•F•F•E•E|https://vrchat.com/home/user/usr_12b98737-c0cb-453e-a780-a251a73fbbe8
-SLOT|4|˚ʚᴋɪᴛᴛʏɞ˚|https://vrchat.com/home/user/usr_7201170c-b06b-477f-abb3-87616d552d4b
-SLOT|5|open|
-SLOT|6|Yosh࿇|https://vrchat.com/home/user/usr_0ea52546-0c35-4715-9921-164301a13013
+none
