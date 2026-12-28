@@ -2,4 +2,5 @@
 nøjī:Admin
 Kalimecha:Admin
 Lord TBT:Admin
+Rumi Grace:VIP
 # ===== AUTO-MANAGED BY DISCORD BOT — do not edit below this line =====
