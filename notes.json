@@ -1,12 +1,19 @@
 {
  "v": 1,
- "updated": "2026-12-30T14:24:35Z",
+ "updated": "2027-01-02T02:53:01Z",
  "notes": [
   {
    "id": "1d38bfdf",
    "text": "Plinko redesign (next week): pegs evenly all the way down both sides (rectangular field, not a triangle), player moves the dropper left/right before dropping.",
    "by": "8PxP8",
    "ts": "2026-12-30T13:19:25.242Z",
+   "pinned": false
+  },
+  {
+   "id": "ee1fdccc",
+   "text": "Companion doesn't show Discord chats (merged timeline / sync.js not working?) - look into it",
+   "by": "8PxP8",
+   "ts": "2026-12-27T14:12:30.770Z",
    "pinned": false
   }
  ]
